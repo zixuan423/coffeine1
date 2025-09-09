@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caffeine Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Caffeine Tracker</h1>
+    <p>Daily recommended limit: <strong>400 mg</strong></p>
+
+    <div id="tracker">
+      <div id="total">0 mg</div>
+      <div class="progress-wrap">
+        <div id="progress" aria-hidden="true"></div>
+      </div>
+      <div id="status">Status: <span id="statusText">Safe</span></div>
+      <div id="remaining">Remaining: 400 mg</div>
+    </div>
+
+    <div class="controls">
+      <button class="drink" data-mg="60" id="espresso">Espresso (60 mg)</button>
+      <button class="drink" data-mg="150" id="americano">Americano (150 mg)</button>
+      <button class="drink" data-mg="80" id="cappuccino">Cappuccino (80 mg)</button>
+      <button id="reset">RESET</button>
+    </div>
+
+    <footer class="note">Tip: Data is saved locally in your browser.</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
